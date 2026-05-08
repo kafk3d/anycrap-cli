@@ -1,0 +1,34 @@
+{
+  "name": "anycrap",
+  "version": "1.0.0",
+  "description": "CLI for the Anycrap API — 35,000+ absurdist AI product concepts on demand.",
+  "type": "module",
+  "bin": {
+    "anycrap": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "tsc"
+  },
+  "keywords": ["anycrap", "cli", "absurdist", "ai", "products", "api", "humor", "fake-data"],
+  "author": "kafk3d",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kafk3d/anycrap-cli.git"
+  },
+  "homepage": "https://anycrap.shop/developers",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": ["dist"],
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.0.0"
+  }
+}
